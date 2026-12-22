@@ -226,6 +226,7 @@ impl Page {
                 promise: None,
                 asserts: None,
                 status: None,
+                lifecycle: None,
                 result: None,
                 depends_on: None,
                 parent: None,
